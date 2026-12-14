@@ -1,6 +1,4 @@
-# Benjamin Cheng
-
-Software engineer in California. I build small AI desks and keep each one in its own repo: notes, policy drafts, citations, and scorers.
+Software engineer in US. I build small AI desks and keep each one in its own repo: notes, policy drafts, citations, and scorers.
 
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
